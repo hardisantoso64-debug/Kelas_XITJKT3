@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita Olahraga – Home</title>
+  <style>
+    /* Reset dasar */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #f9f9f9;
+      color: #222;
+      line-height: 1.5;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    ul {
+      list-style: none;
+    }
+
+    /* Header & nav */
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #ddd;
+      padding: 10px 20px;
+    }
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #e30613; /* merah olahraga */
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav ul {
+      display: flex;
+      gap: 15px;
+    }
+    nav ul li a {
+      color: #333;
+      font-weight: bold;
+      padding: 5px 0;
+    }
+    nav ul li a:hover {
+      color: #e30613;
+    }
+
+    /* Main hero section */
+    .hero {
+      background: url('https://picsum.photos/1200/400') center/cover no-repeat;
+      height: 400px;
+      position: relative;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.4);
+    }
+    .hero .hero-text {
+      position: relative;
+      z-index: 1;
+      max-width: 90%;
+    }
+    .hero .hero-text h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    .hero .hero-text p {
+      font-size: 18px;
+    }
+
+    /* News grid/list */
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 40px auto;
+    }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px,1fr));
+      gap: 20px;
+    }
+    .news-item {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .news-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .news-content {
+      padding: 15px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .news-content h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #e30613;
+    }
+    .news-content p {
+      flex: 1;
+      color: #555;
+    }
+    .news-content .read-more {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #0077cc;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: #ccc;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 60px;
+    }
+    footer a {
+      color: #ccc;
+    }
+    footer a:hover {
+      color: white;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .hero .hero-text h1 {
+        font-size: 32px;
+      }
+      .hero .hero-text p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="logo">BOLA-NEWS</div>
+      <nav>
+        <ul>
+          <li><a href="#">Beranda</a></li>
+          <li><a href="#">Nasional</a></li>
+          <li><a href="#">Internasional</a></li>
+          <li><a href="#">Klub</a></li>
+          <li><a href="#">Transfer</a></li>
+          <li><a href="#">Video</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Breaking: Klub Besar Arahkan Target Musim Ini</h1>
+      <p>Analisis mendalam – prediksi pertandingan – opini eksklusif.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="news-grid">
+      <div class="news-item">
+        <img src="https://picsum.photos/400/250?random=1" alt="Berita 1">
+        <div class="news-content">
+          <h3>Judul Berita 1</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque nec dolor eget urna commodo cursus.</p>
+          <a class="read-more" href="#">Baca selengkapnya →</a>
+        </div>
+      </div>
+      <div class="news-item">
+        <img src="https://picsum.photos/400/250?random=2" alt="Berita 2">
+        <div class="news-content">
+          <h3>Judul Berita 2</h3>
+          <p>Suspendisse potenti. Maecenas at lectus quis ligula suscipit commodo at eget justo.</p>
+          <a class="read-more" href="#">Baca selengkapnya →</a>
+        </div>
+      </div>
+      <div class="news-item">
+        <img src="https://picsum.photos/400/250?random=3" alt="Berita 3">
+        <div class="news-content">
+          <h3>Judul Berita 3</h3>
+          <p>Phasellus commodo odio at mi pretium, id tincidunt quam tincidunt. In non mi sit amet tellus.</p>
+          <a class="read-more" href="#">Baca selengkapnya →</a>
+        </div>
+      </div>
+      <!-- Tambah item sesuai kebutuhan -->
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Bola-News. Semua Hak Dilindungi.</p>
+      <p><a href="#">Privacy Policy</a> | <a href="#">Syarat Penggunaan</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
